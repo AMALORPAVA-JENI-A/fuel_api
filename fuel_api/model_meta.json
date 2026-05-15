@@ -1,0 +1,56 @@
+{
+  "features": [
+    "cylinders",
+    "displacement",
+    "horsepower",
+    "weight",
+    "acceleration",
+    "model_year",
+    "origin",
+    "power_to_weight",
+    "displacement_per_cyl",
+    "weight_x_displacement",
+    "hp_per_cylinder",
+    "log_weight",
+    "log_displacement",
+    "post_oil_crisis"
+  ],
+  "train_r2": 0.8879,
+  "train_mae": 2.0072,
+  "train_rmse": 2.4453,
+  "cv_r2_mean": 0.8573,
+  "cv_r2_std": 0.0454,
+  "n_estimators": 500,
+  "training_rows": 308,
+  "test_rows": 77,
+  "feature_ranges": {
+    "cylinders": {
+      "min": 3.0,
+      "max": 8.0
+    },
+    "displacement": {
+      "min": 68.0,
+      "max": 440.0
+    },
+    "horsepower": {
+      "min": 46.0,
+      "max": 215.0
+    },
+    "weight": {
+      "min": 1613.0,
+      "max": 5140.0
+    },
+    "acceleration": {
+      "min": 8.0,
+      "max": 23.7
+    },
+    "model_year": {
+      "min": 70.0,
+      "max": 82.0
+    },
+    "origin": {
+      "min": 1.0,
+      "max": 3.0
+    }
+  }
+}
